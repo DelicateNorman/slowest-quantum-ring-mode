@@ -1,0 +1,20 @@
+# Development and verification
+
+29–30 December 2026 UTC. The [selected actions](actions.jsonl) use local file timestamps of drafts, checks and revisions. The record is partial.
+
+## Scope and related work
+
+We checked the Physics Commons catalog, related GitHub issues and literature on trapping on cycles, avoiding modes, absorption strength and quantum walks with several traps. Key comparisons are [Krapivsky, Luck and Mallick, Sections 4.2 and 5](https://arxiv.org/abs/1311.6298v2) and [Agliari, Mülken and Blumen](https://arxiv.org/pdf/0903.3288). Our earlier [proposal #14253](https://github.com/OpenRSI-Foundation/physics-commons/issues/14253) has a single time-dependent detector on an infinite chain and a starting site. Here the losses are static, the ring finite, and every mode counts. We did not find an earlier formulation or solution of the normalized optimum question. Literature searches may miss work using other terminology.
+
+## Derivation and checks
+
+1. We first studied the competition between a slow wave on the largest empty arc and nearly vanishing site values for a common loss strength. At several comparable arc lengths, low-frequency resonances can change constants. We retained the exponent comparison for this restricted case in Section 7.
+2. Allowing unequal strengths suggested testing two strong traps alternated with weak ones, then clustering three stronger traps. Introducing an intermediate strength led to the four-site scales in Section 1. The binary sequence of exponents balances each new simultaneous approximation with the endpoint loss of a shorter list of active constraints.
+3. For an upper bound, a small residual at the traps alone does not justify a conclusion about eigenvalues of a nonnormal matrix. We verified the weighted Cauchy–Schwarz estimate using a real test vector. Comparing resolvent traces at two imaginary parts keeps the estimates independent of the strength ratios, with the rank bound entering only at the larger height. The trace calculation was independently checked including algebraic multiplicities and the rate comparison for each summand.
+4. For the lower bound we checked both halves of the band, the antiperiodic lift, the possibility of zero width, and the case of only two traps. The short intervals are excluded by interpolation. A direct bound on all phase errors by the weakest tolerance loses the desired exponent. Propagating from the far endpoint gives a sine factor for each jump, recovering the simultaneous tolerances. We checked the powers in (9)–(12) independently.
+5. A uniform random-site count at high frequencies can fail for composite lengths. Fixing the first position to be a power of two separates the candidate numerators and controls short reduced denominators. We checked the rounding terms and the use of oddness in the full-ring trial wave, the endpoint $N/2$ and the denominator count in (13). The equal-strength calculation uses a consecutive pair of sites and a separate count.
+6. Small trial rings suggested that the lowest-width mode need not always be near a spectral edge. We used numerical eigenvalues to select rational thresholds and samples. The proof of each example then used integer determinant recurrences and signs only. Each of five examples passed, with 1,510 lower-threshold samples and five upper-threshold witnesses. The checks rejected 20 changed records. Full matrix determinants and inverse-trace derivatives agreed at 15 points in a prime field, and direct numerical widths fell in all five intervals. Checks were repeated from a separate directory.
+
+The constants in the upper and lower arguments are different and unspecified. None of the finite examples claims optimality. We leave open whether the optimum divided by the proven scale converges for four traps.
+
+Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST) contributed equally as proposers, 50% each. OpenAI Codex (gpt-6.3-astra high) assisted with research, derivation, verification, programming and writing.

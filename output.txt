@@ -1,0 +1,13 @@
+N=63, x=[0, 1, 4, 7], 1285610 < 10^10 * width < 1285611
+N=127, x=[0, 1, 7, 15], 489980 < 10^10 * width < 489981
+N=129, x=[0, 2, 8, 16], 191221 < 10^10 * width < 191222
+N=181, x=[0, 2, 10, 22], 112285 < 10^10 * width < 112286
+N=255, x=[0, 2, 14, 31], 173729 < 10^10 * width < 173730
+Exact sign samples: 1510
+Altered records rejected: 20
+Direct N=63 scaled width 1285610.825
+Direct N=127 scaled width 489980.688
+Direct N=129 scaled width 191221.441
+Direct N=181 scaled width 112285.244
+Direct N=255 scaled width 173729.678
+Full finite-field determinants and derivatives checked: 15
